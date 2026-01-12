@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="Formulario de inscripción a torneos de Warzone"
+    />
+    <meta name="author" content="Miguel Quesada" />
+    <title>Inscripción - Warzone Arena</title>
+    <link rel="icon" href="img/icono3.png" />
+  </head>
+
+  <body>
+    <!-- CABECERA -->
+    <header>
+      <h1>Warzone Arena</h1>
+      <p>Inscripción a torneos de Call of Duty: Warzone</p>
+
+      <!-- MENÚ DE NAVEGACIÓN -->
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="torneos.html">Torneos</a></li>
+          <li><a href="inscripcion.html">Inscripción</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+      <!-- SECCIÓN INTRO CON IMAGEN -->
+      <section>
+        <h2>Participa y compite</h2>
+
+        <img
+          src="img/equipo.jpg"
+          alt="Equipo de jugadores de Warzone"
+          width="350"
+        />
+
+        <p>
+          Forma tu equipo y demuestra tu nivel en nuestros torneos oficiales.
+        </p>
+      </section>
+
+      <!-- SECCIÓN FORMULARIO -->
+      <section>
+        <h2>Formulario de Inscripción</h2>
+        <p>
+          Completa el siguiente formulario para participar en nuestros torneos
+          competitivos de <strong>Warzone</strong>.
+        </p>
+      </section>
+
+      <section>
+        <form action="#" method="post" style="background-color: #ffffff; color: #000000; padding: 10px;">
+
+          <fieldset style="background-color: #f5f5f5; color: #000000;">
+            <legend style="color: #000000;">Datos del Equipo</legend>
+
+            <label for="equipo">Nombre del equipo:</label><br />
+            <input type="text" id="equipo" name="equipo" required /><br /><br />
+
+            <label for="capitan">Nick del capitán:</label><br />
+            <input type="text" id="capitan" name="capitan" required /><br /><br />
+
+            <label for="email">Correo electrónico:</label><br />
+            <input type="email" id="email" name="email" required /><br /><br />
+          </fieldset>
+
+          <br />
+
+          <fieldset style="background-color: #ffffff; color: #3e19c4;">
+            <legend style="color: #000000;">Datos del Torneo</legend>
+
+            <label for="modalidad">Modalidad:</label><br />
+            <select id="modalidad" name="modalidad">
+              <option value="solo">Solo</option>
+              <option value="duos">Dúos</option>
+              <option value="trios">Tríos</option>
+              <option value="escuadrones">Escuadras</option>
+            </select><br /><br />
+
+            <label>Plataforma:</label><br />
+            <input type="radio" name="plataforma" value="pc" /> PC<br />
+            <input type="radio" name="plataforma" value="consola" /> Consola<br />
+            <input type="radio" name="plataforma" value="mixta" /> Mixta<br /><br />
+
+            <label for="jugadores">Número de jugadores:</label><br />
+            <input type="number" id="jugadores" name="jugadores" min="1" max="4" /><br /><br />
+          </fieldset>
+
+          <br />
+
+          <fieldset style="background-color: #f5f5f5; color: #000000;">
+            <legend style="color: #000000;">Normas</legend>
+
+            <input type="checkbox" id="normas" name="normas" required />
+            <label for="normas"> Acepto las normas del torneo </label><br /><br />
+          </fieldset>
+
+          <br />
+
+          <input
+            type="submit"
+            value="Inscribirse"
+            style="background-color: #dddddd; color: #000000;"
+          />
+          <input
+            type="reset"
+            value="Borrar datos"
+            style="background-color: #dddddd; color: #000000;"
+          />
+
+        </form>
+      </section>
+    </main>
+
+    <!-- BARRA LATERAL -->
+    <aside>
+      <h3>Importante</h3>
+      <p>Revisa bien los datos antes de enviar el formulario.</p>
+    </aside>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+      <p>&copy; 2025 Warzone Arena. Todos los derechos reservados.</p>
+      <address>
+        Contacto:
+        <a href="mailto:info@warzonearena.com">info@warzonearena.com</a>
+      </address>
+    </footer>
+  </body>
+</html>
